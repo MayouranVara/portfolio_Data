@@ -2,3 +2,23 @@
 @media(max-width:900px){.hero{grid-template-columns:1fr .8fr;gap:15px}.hero-visual{transform:scale(.88);transform-origin:center}.about-grid{gap:45px}.timeline-item{grid-template-columns:150px 20px 1fr}.project-meta{font-size:7px}.skills-grid{grid-template-columns:1fr 1fr}.skill-panel:last-child{grid-column:span 2}}
 @media(max-width:680px){.section-wrap{width:min(100% - 38px,var(--max))}.site-header{height:70px;padding:0 19px}.desktop-nav{display:none;position:absolute;top:69px;left:0;right:0;background:rgba(8,13,24,.97);padding:22px 24px 26px;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.desktop-nav.open{display:flex}.header-cta{margin-left:auto;margin-right:12px;padding:8px 10px;font-size:10px}.menu-toggle{display:block}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:75px;padding-bottom:100px;min-height:auto}.hero-copy{max-width:none}.hero h1{font-size:clamp(52px,14vw,76px)}.hero-lead{font-size:17px}.hero-meta{margin-top:35px;gap:12px 18px}.hero-visual{height:390px;transform:none;margin-top:10px}.profile-frame{width:220px;height:285px}.orbit-one{width:340px;height:230px}.orbit-two{width:280px;height:350px}.card-top{right:0;top:45px}.card-bottom{left:0;bottom:40px}.scroll-cue{bottom:25px}.strip-inner{height:82px;gap:14px}.strip-inner p{font-size:15px}.mono-label{font-size:7px}.section-block{padding-top:83px;padding-bottom:80px}.section-heading{display:block;margin-bottom:35px}.section-heading h2{font-size:42px}.section-aside{margin-top:18px;max-width:420px}.about-grid{grid-template-columns:1fr;gap:30px}.about-main .large-copy{font-size:19px}.timeline-item{grid-template-columns:1fr 18px;gap:13px;padding:23px 0}.timeline-date{grid-column:1 / -1;padding:0}.timeline-marker{grid-column:2;grid-row:2}.timeline-content{grid-column:1;grid-row:2}.timeline-marker:after{height:calc(100% + 55px)}.timeline-title h3{font-size:14px}.timeline-content p{font-size:11px}.project-grid{grid-template-columns:1fr}.project-featured{grid-column:auto;display:block}.project-featured .project-art{height:220px;min-height:0;border:0;border-bottom:1px solid var(--line)}.project-info{padding:20px}.project-info p{min-height:0}.project-filters{gap:6px}.filter-btn{padding:7px 9px;font-size:9px}.skills-grid{grid-template-columns:1fr}.skill-panel:last-child{grid-column:auto}.skill-panel{min-height:0}.skill-panel p{min-height:0}.contact-inner{padding-top:75px}.contact-layout{display:block;padding:28px 0 55px}.contact-layout h2{font-size:62px}.contact-actions{margin-top:27px;max-width:300px}.contact-footer{font-size:7px}.site-footer .section-wrap{gap:10px;flex-direction:column}.modal-panel{padding:30px 23px}.modal-panel h2{font-size:27px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Detailed professional experience */
+.brand-name span{white-space:nowrap}
+.timeline-item{grid-template-columns:190px 24px minmax(0,1fr);gap:20px;padding:34px 0}
+.timeline-location{display:inline-block;margin-top:8px;color:#536783;font:9px var(--font);letter-spacing:0}
+.timeline-company-row{display:flex;align-items:center;gap:15px;margin-bottom:12px}
+.company-logo{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border:1px solid rgba(148,163,184,.18);border-radius:10px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));position:relative;overflow:hidden}
+.company-logo img{width:29px;height:29px;object-fit:contain;position:absolute;inset:0;margin:auto}
+.company-logo span{font-size:13px;font-weight:800;letter-spacing:-.08em;color:#dce9ff}
+.company-logo:has(img[src]) span{opacity:.0}
+.orange-logo{background:#f47721;border-color:#f47721}
+.bouygues-logo{background:#174d9b;border-color:#2865b5}
+.airfrance-logo{background:#102e58;border-color:#244b7d}
+.timeline-subtitle{margin-top:4px;color:#6e85a6;font:9px var(--mono);letter-spacing:.045em}
+.experience-points{margin:12px 0 16px;padding-left:17px;max-width:790px;color:#8999b1;font-size:12px;line-height:1.85}
+.experience-points li{padding-left:4px;margin:6px 0}
+.experience-points li::marker{color:#4b91f5}
+.experience-points strong{color:#d5e1f2;font-weight:700}
+@media(max-width:900px){.timeline-item{grid-template-columns:150px 20px minmax(0,1fr)}}
+@media(max-width:680px){.timeline-item{grid-template-columns:1fr 18px;gap:13px}.timeline-company-row{align-items:flex-start}.company-logo{width:42px;height:42px;flex-basis:42px}.experience-points{font-size:11px;line-height:1.8}.timeline-subtitle{font-size:8px}.brand-name span{font-size:8px}}
